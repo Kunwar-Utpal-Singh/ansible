@@ -1,0 +1,16 @@
+Please folow the Ansible Documentation.
+https://docs.ansible.com/projects/ansible/latest/index.html
+https://docs.ansible.com/projects/ansible/latest/installation_guide/installation_distros.html
+
+$ sudo apt update
+$ sudo apt install software-properties-common
+$ sudo add-apt-repository --yes --update ppa:ansible/ansible
+$ sudo apt install ansible
+$ ansible --version
+
+https://docs.ansible.com/ansible/latest/installation_guide/installation_distros.html#installing-ansible-on-ubuntu
+
+Note: You can install target machine on Your window but for Controle node you can install WSL and top of that you can install Ubuntu on your Window.
+
+
+
